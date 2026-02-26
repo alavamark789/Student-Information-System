@@ -1,0 +1,142 @@
+/* Import a professional sans-serif font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Global resets and typography */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  background-color: #f4fbf8; /* very light green tint */
+  color: #12221a;
+}
+
+.container {
+  max-width: 980px;
+  margin: 40px auto;
+  padding: 34px;
+  background-color: #ffffff;
+  box-shadow: 0 6px 20px rgba(2,50,32,0.06);
+  border-radius: 12px;
+  border: 1px solid rgba(0,115,51,0.09);
+}
+
+h1 {
+  margin-bottom: 26px;
+  color: #036738; /* De La Salle green */
+  font-weight: 700;
+  font-size: 2.25rem;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+input,
+select {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  flex: 1 1 180px;
+  background-color: #fff;          /* white background for fields */
+  color: #333;                    /* dark text */
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+input::placeholder,
+select::placeholder {
+  color: #999;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52,152,219,0.2);
+}
+
+input:hover,
+select:hover {
+  border-color: #bbb;
+}
+button {
+  padding: 10px 18px;
+  background-color: #036738; /* primary green */
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.18s, transform 0.08s;
+}
+
+button:hover:not(:disabled) {
+  background-color: #024d2d; /* darker on hover */
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  background-color: #c9dcd3;
+  color: #6a6a6a;
+  cursor: not-allowed;
+}
+
+.search-section {
+  margin: 25px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-section input {
+  flex: 1;
+}
+
+.search-section button {
+  flex: 0 0 auto;
+  background-color: #02a85a; /* secondary green for the sort button */
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+}
+
+th, td {
+  border: 1px solid rgba(0,0,0,0.06);
+  padding: 14px 16px;
+  text-align: left;
+}
+
+th {
+  background-color: #036738; /* header green */
+  color: #fff;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background-color: #fbfdfb; /* subtle alternate row */
+}
+
+/* Dean's Lister highlight */
+.gold-row {
+  background-color: #fff7e6 !important;
+}
+
+@media (max-width: 600px) {
+  form {
+    flex-direction: column;
+  }
+  .search-section {
+    flex-direction: column;
+  }
+}
